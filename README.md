@@ -31,7 +31,6 @@ Ubuntu with g++ and make.
 
   - Prepare the test files.
    - You can use Real-life Transactional, CAIDA, MAWI, DataCenter and so on to test its performance. The code can support  multiple file formats, including .pcap, .dat and .csv.
-   - You can use the dataset _1.pcap_ to test.
 
 
    #### Compile
